@@ -42,7 +42,7 @@ class Config extends Extension
             /* @var \Illuminate\Routing\Router $router */
             $router->resource(
                 config('admin.extensions.config.name', 'config'),
-                config('admin.extensions.config.controller', 'Encore\Admin\Config\ConfigController')
+                config('admin.extensions.config.controller', 'Ladmin\Config\ConfigController')
             );
         });
     }
